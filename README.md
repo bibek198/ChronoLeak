@@ -1,3 +1,2 @@
 ### ChronoLeak 
-ChronoLeak is Rust cryptographic library timing and side channel analysis tool. It aims to understand points where the standard compiler optimization leads to side channel
-and timing related vulnerabilities. 
+ChronoLeak is Rust cryptographic library timing and side channel analysis tool. It aims to understand points where the standard compiler optimization leads to side channel and timing related vulnerabilities. All of the popular rust compilers performs optimization at the compile time, these compile time optimization breaks the defensive programming technique used by the developers. 
